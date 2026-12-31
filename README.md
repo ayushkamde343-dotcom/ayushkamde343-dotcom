@@ -58,7 +58,7 @@
 ### 📊 Monitoring & Databases
 
 <p>
-  <img src="https://skillicons.dev/icons?i=prometheus,grafana,mysql,nginx" alt="Prometheus Grafana MySQL Nginx" />
+  <img src="https://skillicons.dev/icons?i=prometheus,grafana,nginx" alt="Prometheus Grafana MySQL Nginx" />
 </p>
 
 <p>
