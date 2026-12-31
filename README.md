@@ -33,7 +33,7 @@
 ### ☁️ Cloud Platforms
 
 <p>
-  <img src="https://skillicons.dev/icons?i=aws,azure" alt="AWS" />
+  <img src="https://skillicons.dev/icons?i=aws" alt="AWS" />
 </p>
 
 ### 🚀 DevOps & CI/CD
