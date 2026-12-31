@@ -70,7 +70,7 @@
 
 ## 📂 Projects
 
-### 1. ZIDD 3.0 – Cloud & DevOps Project
+### 1.  E-Commerce Microservices Project
 
 - Participated in a team-based academic project.
 - Worked on microservices deployment using Docker and Kubernetes.
@@ -83,11 +83,6 @@
 - Explored web, application and database layers.
 - Learned application deployment and infrastructure concepts.
 
-### 3. E-Commerce Microservices Project
-
-- Practicing microservices-based application deployment.
-- Exploring Docker containerization and Kubernetes orchestration.
-- Learning CI/CD pipeline implementation.
 
 ---
 
