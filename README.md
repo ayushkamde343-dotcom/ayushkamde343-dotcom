@@ -9,7 +9,7 @@
   </a>
 </p>
 
-<p align="center">
+<p align="left">
   <img src="https://raw.githubusercontent.com/mikonoid/mikonoid/main/images/gifs/coder3.gif"
        alt="Coding GIF"
        width="50%" />
