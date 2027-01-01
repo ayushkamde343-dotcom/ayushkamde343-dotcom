@@ -22,11 +22,11 @@
 - 🤝 Experienced in collaborating on team-based academic Cloud & DevOps projects.
 - 🎯 Actively seeking an entry-level Cloud or DevOps Engineer opportunity.
 
-    </td>
-    <td width="40%" align="right" valign="middle">
-      <img src="https://raw.githubusercontent.com/mikonoid/mikonoid/main/images/gifs/coder3.gif"
-           alt="Coding GIF"
-           width="100%" />
+    <p align="right">
+  <img src="./images/coder.gif"
+       alt="Coding Animation"
+       width="40%" />
+</p>
     </td>
   </tr>
 </table>
