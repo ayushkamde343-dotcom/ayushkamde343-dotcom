@@ -8,13 +8,9 @@
     <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Aspiring+Cloud+%26+DevOps+Engineer;AWS+Cloud+Enthusiast;Docker+%26+Kubernetes;Learning+CI%2FCD+Automation" alt="Typing SVG" />
   </a>
 </p>
-
-<p align="right">
-  <img src="https://raw.githubusercontent.com/mikonoid/mikonoid/main/images/gifs/coder3.gif"
-       alt="Coding GIF"
-       width="40%" />
-</p>
----
+<table>
+  <tr>
+    <td width="60%" valign="top">
 
 ## 🙋‍♂️ About Me
 
@@ -25,6 +21,15 @@
 - 📊 Exploring Prometheus, Grafana and AWS CloudWatch.
 - 🤝 Participated in team-based academic DevOps projects.
 - 📚 Continuously improving my Cloud & DevOps skills.
+
+    </td>
+    <td width="40%" align="right" valign="middle">
+      <img src="https://raw.githubusercontent.com/mikonoid/mikonoid/main/images/gifs/coder3.gif"
+           alt="Coding GIF"
+           width="100%" />
+    </td>
+  </tr>
+</table>
 
 ---
 
