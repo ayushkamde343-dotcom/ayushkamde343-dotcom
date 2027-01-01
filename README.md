@@ -21,12 +21,11 @@
 - 📊 Learning monitoring and observability with Prometheus, Grafana and AWS CloudWatch.
 - 🤝 Experienced in collaborating on team-based academic Cloud & DevOps projects.
 - 🎯 Actively seeking an entry-level Cloud or DevOps Engineer opportunity.
-
-   </td>
-    <td width="40%" align="right" valign="middle">
-      <img src="https://raw.githubusercontent.com/mikonoid/mikonoid/main/images/gifs/coder3.gif"
-           alt="Coding GIF"
-           width="100%" />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mikonoid/mikonoid/main/images/gifs/coder3.gif"
+       alt="Coding GIF"
+       width="50%" />
+</p>
 </p>
     </td>
   </tr>
