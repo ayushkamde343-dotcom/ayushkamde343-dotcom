@@ -10,23 +10,22 @@
 </p>
 <table>
   <tr>
-    <td width="60%" valign="top">
-
-## 🙋‍♂️ About Me
-
-- ☁️ Aspiring Cloud & DevOps Engineer passionate about cloud infrastructure and automation.
-- 🚀 Hands-on experience building and deploying applications using AWS, Docker and Kubernetes.
-- ⚙️ Familiar with CI/CD automation using Jenkins and infrastructure provisioning using Terraform.
-- 🔐 Interested in cloud security, infrastructure reliability and DevSecOps practices.
-- 📊 Learning monitoring and observability with Prometheus, Grafana and AWS CloudWatch.
-- 🤝 Experienced in collaborating on team-based academic Cloud & DevOps projects.
-- 🎯 Actively seeking an entry-level Cloud or DevOps Engineer opportunity.
-<p align="center">
-  <img src="https://raw.githubusercontent.com/mikonoid/mikonoid/main/images/gifs/coder3.gif"
-       alt="Coding GIF"
-       width="50%" />
-</p>
-</p>
+    <td width="65%" valign="top">
+      <h2>🙋‍♂️ About Me</h2>
+      <ul>
+        <li>☁️ Aspiring Cloud & DevOps Engineer passionate about cloud infrastructure and automation.</li>
+        <li>🚀 Hands-on experience building and deploying applications using AWS, Docker and Kubernetes.</li>
+        <li>⚙️ Familiar with CI/CD automation using Jenkins and infrastructure provisioning using Terraform.</li>
+        <li>🔐 Interested in cloud security, infrastructure reliability and DevSecOps practices.</li>
+        <li>📊 Learning monitoring with Prometheus, Grafana and AWS CloudWatch.</li>
+        <li>🤝 Experienced in team-based academic Cloud & DevOps projects.</li>
+        <li>🎯 Actively seeking an entry-level Cloud or DevOps Engineer opportunity.</li>
+      </ul>
+    </td>
+    <td width="35%" align="center" valign="middle">
+      <img src="https://raw.githubusercontent.com/mikonoid/mikonoid/main/images/gifs/coder3.gif"
+           width="100%"
+           alt="Coding GIF" />
     </td>
   </tr>
 </table>
