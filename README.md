@@ -14,13 +14,13 @@
 
 ## 🙋‍♂️ About Me
 
-- 🎯 Aspiring Cloud & DevOps Engineer seeking an entry-level opportunity.
-- ☁️ Learning AWS Cloud and infrastructure management.
-- 🚀 Hands-on project experience with Docker, Kubernetes, Terraform and Jenkins.
-- ⚙️ Interested in CI/CD pipeline automation.
-- 📊 Exploring Prometheus, Grafana and AWS CloudWatch.
-- 🤝 Participated in team-based academic DevOps projects.
-- 📚 Continuously improving my Cloud & DevOps skills.
+- ☁️ Aspiring Cloud & DevOps Engineer passionate about cloud infrastructure and automation.
+- 🚀 Hands-on experience building and deploying applications using AWS, Docker and Kubernetes.
+- ⚙️ Familiar with CI/CD automation using Jenkins and infrastructure provisioning using Terraform.
+- 🔐 Interested in cloud security, infrastructure reliability and DevSecOps practices.
+- 📊 Learning monitoring and observability with Prometheus, Grafana and AWS CloudWatch.
+- 🤝 Experienced in collaborating on team-based academic Cloud & DevOps projects.
+- 🎯 Actively seeking an entry-level Cloud or DevOps Engineer opportunity.
 
     </td>
     <td width="40%" align="right" valign="middle">
